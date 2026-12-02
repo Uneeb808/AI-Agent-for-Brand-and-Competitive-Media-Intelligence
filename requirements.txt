@@ -1,0 +1,7 @@
+groq>=1.7.0
+requests>=2.31
+pandas>=2.0
+sqlalchemy>=2.0
+python-dotenv>=1.0
+streamlit>=1.63.0
+plotly>=7.0.0feedparser
